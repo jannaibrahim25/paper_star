@@ -1,0 +1,18 @@
+paper_star/
+├── lib/
+│   ├── main.dart
+│   ├── theme.dart
+│   ├── sound_manager.dart
+│   ├── screens/
+│   │   ├── home_screen.dart
+│   │   ├── star_counter_screen.dart
+│   │   ├── template_screen.dart
+│   │   ├── discover_screen.dart
+│   │   ├── community_screen.dart
+│   │   └── profile_screen.dart
+│   └── widgets/
+│       ├── star_bank.dart
+│       ├── whimsical_button.dart
+│       └── manual_entry_sheet.dart
+├── pubspec.yaml
+└── (other auto-generated folders)
